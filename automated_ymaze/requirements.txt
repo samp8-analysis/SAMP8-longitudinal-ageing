@@ -1,0 +1,9 @@
+# Versions used in the study should be pinned here (run `pip freeze` in the analysis environment).
+numpy
+pandas
+opencv-python
+holoviews
+bokeh
+scipy
+tqdm
+jupyter
