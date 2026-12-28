@@ -1,0 +1,16 @@
+# Research data
+*.xlsx
+*.xls
+*.csv
+
+# Generated outputs
+outputs/
+
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# macOS system files
+.DS_Store
